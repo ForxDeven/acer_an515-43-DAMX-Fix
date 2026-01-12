@@ -1,0 +1,8 @@
+make -C /lib/modules/6.17.12-300.fc43.x86_64/build M=/home/ali/DAMX-Fix/driver_src modules
+make[1]: Entering directory '/usr/src/kernels/6.17.12-300.fc43.x86_64'
+make[2]: Entering directory '/home/ali/DAMX-Fix/driver_src'
+warning: the compiler differs from the one used to build the kernel
+  The kernel was built by: gcc (GCC) 15.2.1 20251111 (Red Hat 15.2.1-4)
+  You are using:           gcc (GCC) 15.2.1 20251211 (Red Hat 15.2.1-5)
+make[2]: Leaving directory '/home/ali/DAMX-Fix/driver_src'
+make[1]: Leaving directory '/usr/src/kernels/6.17.12-300.fc43.x86_64'
